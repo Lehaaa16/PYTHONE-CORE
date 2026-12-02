@@ -8,9 +8,9 @@ GREEN = "\033[92m"  # зелений
 CYAN = "\033[96m"  # блакитний
 MAGENTA = "\033[95m"  # рожевий
 
+att = 0
 r = RandomWords()
 word = r.get_random_word().lower()
-att = 0
 
 while not word or not word.isalpha():
     word = r.get_random_word().lower()
