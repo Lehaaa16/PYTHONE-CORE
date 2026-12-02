@@ -1,13 +1,11 @@
 from random_word import RandomWords
 
 RESET = "\033[0m"  # Скидання кольору
-GRAY = "\033[90m"  # темно-сірий
 RED = "\033[91m"  # червоний
 ORANGE = "\033[33m"  # помаранчевий
 YELLOW = "\033[93m"  # жовтий
 GREEN = "\033[92m"  # зелений
 CYAN = "\033[96m"  # блакитний
-BLUE = "\033[94m"  # синій
 MAGENTA = "\033[95m"  # рожевий
 
 r = RandomWords()
