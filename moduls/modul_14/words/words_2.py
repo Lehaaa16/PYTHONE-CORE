@@ -9,11 +9,10 @@ CYAN = "\033[96m"  # блакитний
 MAGENTA = "\033[95m"  # рожевий
 
 att = 0
-r = RandomWords()
-word = r.get_random_word().lower()
+word = RandomWords().get_random_word().lower()
 
 while not word or not word.isalpha():
-    word = r.get_random_word().lower()
+    word = RandomWords().get_random_word().lower()
 
 txt = ["_"] * len(word)
 
