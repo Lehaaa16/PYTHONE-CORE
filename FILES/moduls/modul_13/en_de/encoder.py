@@ -1,4 +1,4 @@
-from moduls.modul_13.cipher.colours import Colors
+from FILES.moduls.modul_13.cipher.colours import Colors
 from cipher import encrypt
 
 print(f"{Colors.BOLD}{Colors.BLUE}=== Шифрування та запис у файл ==={Colors.RESET}")

@@ -1,4 +1,4 @@
-from moduls.modul11.list_make import list_make
+from FILES.moduls.modul11.list_make import list_make
 
 
 def fib(n):

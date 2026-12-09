@@ -1,4 +1,4 @@
-from moduls.modul_13.cipher import languages
+from FILES.moduls.modul_13.cipher import languages
 
 alphabets = [
     languages.ukr_low,
