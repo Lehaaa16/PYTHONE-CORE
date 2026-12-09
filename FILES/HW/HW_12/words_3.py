@@ -80,7 +80,7 @@ while True:
     save_score = input(f"\n{MAGENTA}Бажаєте додати своє ім'я до таблиці рекордів? (так/ні): {RESET}").strip().lower()
 
     if save_score in ["так", "yes", "y", "т", "пак", "тае"]:
-        # Збираємо вже зайняті імена з файлу саме в момент збереження
+        # Збираємо вже зайняті імена з файлу в момент збереження
         existing_names = set()
         if os.path.exists(FILENAME):
             with open(FILENAME, "r", encoding="utf-8") as f:
