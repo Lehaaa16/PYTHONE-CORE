@@ -92,7 +92,7 @@ def get_pair_record(rates: list[RateRecord], foreign_code: int) -> RateRecord | 
 
 
 def convert_amount(
-    rates: list[RateRecord], amount: float, code_from: int, code_to: int
+        rates: list[RateRecord], amount: float, code_from: int, code_to: int
 ) -> tuple[float, str] | None:
     """
     Конвертує суму за правилами:
