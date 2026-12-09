@@ -18,7 +18,7 @@ while True:
         print(f"{RED}Введіть нормальну відповідь!{RESET}")
 
     if ans == "n":
-        print(f"{RED}Program termination...")
+        print(f"{RED}Program termination...{RESET}")
         break
     # show randon word from list: words = []
     word = random.choice(words)
