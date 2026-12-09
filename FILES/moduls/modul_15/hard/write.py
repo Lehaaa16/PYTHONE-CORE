@@ -10,4 +10,4 @@ words = requests.get('https://random-word-api.herokuapp.com/all').json()
 with open("words.txt", "w", encoding="utf-8") as file:
     file.write("\n".join(words))
 
-print(f"{MAGENTA}Готово! {BLUE}{len(words)}{MAGENTA} слів успішно збережно у {BLUE}words.txt!{RESET}")
+print(f"{MAGENTA}Готово! {BLUE}{len(words)} {MAGENTA}слів успішно збережно у {BLUE}words.txt! {RESET}")
