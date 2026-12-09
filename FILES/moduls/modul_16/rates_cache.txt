@@ -1,0 +1,650 @@
+{
+  "updated_at": "2026-12-09 20:05:03",
+  "rates": [
+    {
+      "currencyCodeA": 840,
+      "currencyCodeB": 980,
+      "date": 1796823373,
+      "rateBuy": 45.04,
+      "rateSell": 45.4401
+    },
+    {
+      "currencyCodeA": 978,
+      "currencyCodeB": 980,
+      "date": 1796797873,
+      "rateBuy": 48.83,
+      "rateSell": 49.4903
+    },
+    {
+      "currencyCodeA": 978,
+      "currencyCodeB": 840,
+      "date": 1796823606,
+      "rateBuy": 1.083,
+      "rateSell": 1.093
+    },
+    {
+      "currencyCodeA": 826,
+      "currencyCodeB": 980,
+      "date": 1796839485,
+      "rateCross": 59.183
+    },
+    {
+      "currencyCodeA": 392,
+      "currencyCodeB": 980,
+      "date": 1796839415,
+      "rateCross": 0.2837
+    },
+    {
+      "currencyCodeA": 756,
+      "currencyCodeB": 980,
+      "date": 1796839485,
+      "rateCross": 53.3892
+    },
+    {
+      "currencyCodeA": 156,
+      "currencyCodeB": 980,
+      "date": 1796839440,
+      "rateCross": 6.8127
+    },
+    {
+      "currencyCodeA": 784,
+      "currencyCodeB": 980,
+      "date": 1796839432,
+      "rateCross": 12.3748
+    },
+    {
+      "currencyCodeA": 971,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.6754
+    },
+    {
+      "currencyCodeA": 8,
+      "currencyCodeB": 980,
+      "date": 1796839448,
+      "rateCross": 0.5535
+    },
+    {
+      "currencyCodeA": 51,
+      "currencyCodeB": 980,
+      "date": 1796839466,
+      "rateCross": 0.1272
+    },
+    {
+      "currencyCodeA": 973,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.0495
+    },
+    {
+      "currencyCodeA": 32,
+      "currencyCodeB": 980,
+      "date": 1796839285,
+      "rateCross": 0.0294
+    },
+    {
+      "currencyCodeA": 36,
+      "currencyCodeB": 980,
+      "date": 1796839085,
+      "rateCross": 29.9337
+    },
+    {
+      "currencyCodeA": 944,
+      "currencyCodeB": 980,
+      "date": 1796839389,
+      "rateCross": 26.6953
+    },
+    {
+      "currencyCodeA": 50,
+      "currencyCodeB": 980,
+      "date": 1796811371,
+      "rateCross": 0.3653
+    },
+    {
+      "currencyCodeA": 975,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 25.0483
+    },
+    {
+      "currencyCodeA": 48,
+      "currencyCodeB": 980,
+      "date": 1796837636,
+      "rateCross": 120.5361
+    },
+    {
+      "currencyCodeA": 108,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.0135
+    },
+    {
+      "currencyCodeA": 96,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 34.8506
+    },
+    {
+      "currencyCodeA": 68,
+      "currencyCodeB": 980,
+      "date": 1796786708,
+      "rateCross": 3.7501
+    },
+    {
+      "currencyCodeA": 986,
+      "currencyCodeB": 980,
+      "date": 1796839152,
+      "rateCross": 7.9727
+    },
+    {
+      "currencyCodeA": 72,
+      "currencyCodeB": 980,
+      "date": 1796810089,
+      "rateCross": 3.3671
+    },
+    {
+      "currencyCodeA": 933,
+      "currencyCodeB": 980,
+      "date": 1796831456,
+      "rateCross": 14.904
+    },
+    {
+      "currencyCodeA": 124,
+      "currencyCodeB": 980,
+      "date": 1796839462,
+      "rateCross": 31.9134
+    },
+    {
+      "currencyCodeA": 976,
+      "currencyCodeB": 980,
+      "date": 1796822751,
+      "rateCross": 0.0201
+    },
+    {
+      "currencyCodeA": 152,
+      "currencyCodeB": 980,
+      "date": 1796835380,
+      "rateCross": 0.0441
+    },
+    {
+      "currencyCodeA": 170,
+      "currencyCodeB": 980,
+      "date": 1796838249,
+      "rateCross": 0.013
+    },
+    {
+      "currencyCodeA": 188,
+      "currencyCodeB": 980,
+      "date": 1796838613,
+      "rateCross": 0.1031
+    },
+    {
+      "currencyCodeA": 192,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 1.8776
+    },
+    {
+      "currencyCodeA": 203,
+      "currencyCodeB": 980,
+      "date": 1796839491,
+      "rateCross": 2.0266
+    },
+    {
+      "currencyCodeA": 262,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.2521
+    },
+    {
+      "currencyCodeA": 208,
+      "currencyCodeB": 980,
+      "date": 1796839452,
+      "rateCross": 6.6177
+    },
+    {
+      "currencyCodeA": 12,
+      "currencyCodeB": 980,
+      "date": 1796839466,
+      "rateCross": 0.328
+    },
+    {
+      "currencyCodeA": 818,
+      "currencyCodeB": 980,
+      "date": 1796839489,
+      "rateCross": 0.8423
+    },
+    {
+      "currencyCodeA": 230,
+      "currencyCodeB": 980,
+      "date": 1796748060,
+      "rateCross": 0.2812
+    },
+    {
+      "currencyCodeA": 981,
+      "currencyCodeB": 980,
+      "date": 1796839487,
+      "rateCross": 17.7657
+    },
+    {
+      "currencyCodeA": 936,
+      "currencyCodeB": 980,
+      "date": 1796834558,
+      "rateCross": 3.8283
+    },
+    {
+      "currencyCodeA": 270,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.6259
+    },
+    {
+      "currencyCodeA": 324,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.0045
+    },
+    {
+      "currencyCodeA": 344,
+      "currencyCodeB": 980,
+      "date": 1796839451,
+      "rateCross": 5.8046
+    },
+    {
+      "currencyCodeA": 191,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 6.5018
+    },
+    {
+      "currencyCodeA": 348,
+      "currencyCodeB": 980,
+      "date": 1796839488,
+      "rateCross": 0.1341
+    },
+    {
+      "currencyCodeA": 360,
+      "currencyCodeB": 980,
+      "date": 1796839274,
+      "rateCross": 0.0024
+    },
+    {
+      "currencyCodeA": 376,
+      "currencyCodeB": 980,
+      "date": 1796839442,
+      "rateCross": 13.9488
+    },
+    {
+      "currencyCodeA": 356,
+      "currencyCodeB": 980,
+      "date": 1796839116,
+      "rateCross": 0.4913
+    },
+    {
+      "currencyCodeA": 368,
+      "currencyCodeB": 980,
+      "date": 1796839436,
+      "rateCross": 0.03
+    },
+    {
+      "currencyCodeA": 352,
+      "currencyCodeB": 980,
+      "date": 1796839485,
+      "rateCross": 0.3597
+    },
+    {
+      "currencyCodeA": 400,
+      "currencyCodeB": 980,
+      "date": 1796836081,
+      "rateCross": 64.179
+    },
+    {
+      "currencyCodeA": 404,
+      "currencyCodeB": 980,
+      "date": 1796838862,
+      "rateCross": 0.3495
+    },
+    {
+      "currencyCodeA": 417,
+      "currencyCodeB": 980,
+      "date": 1796838500,
+      "rateCross": 0.5194
+    },
+    {
+      "currencyCodeA": 116,
+      "currencyCodeB": 980,
+      "date": 1796826001,
+      "rateCross": 0.0111
+    },
+    {
+      "currencyCodeA": 410,
+      "currencyCodeB": 980,
+      "date": 1796839201,
+      "rateCross": 0.0346
+    },
+    {
+      "currencyCodeA": 414,
+      "currencyCodeB": 980,
+      "date": 1796837606,
+      "rateCross": 146.7841
+    },
+    {
+      "currencyCodeA": 398,
+      "currencyCodeB": 980,
+      "date": 1796839255,
+      "rateCross": 0.0976
+    },
+    {
+      "currencyCodeA": 418,
+      "currencyCodeB": 980,
+      "date": 1796821224,
+      "rateCross": 0.002
+    },
+    {
+      "currencyCodeA": 422,
+      "currencyCodeB": 980,
+      "date": 1796765835,
+      "rateCross": 0.0005
+    },
+    {
+      "currencyCodeA": 144,
+      "currencyCodeB": 980,
+      "date": 1796839485,
+      "rateCross": 0.1364
+    },
+    {
+      "currencyCodeA": 434,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 6.9476
+    },
+    {
+      "currencyCodeA": 504,
+      "currencyCodeB": 980,
+      "date": 1796837979,
+      "rateCross": 4.5055
+    },
+    {
+      "currencyCodeA": 498,
+      "currencyCodeB": 980,
+      "date": 1796839491,
+      "rateCross": 2.4696
+    },
+    {
+      "currencyCodeA": 969,
+      "currencyCodeB": 980,
+      "date": 1796705262,
+      "rateCross": 0.0097
+    },
+    {
+      "currencyCodeA": 807,
+      "currencyCodeB": 980,
+      "date": 1796838691,
+      "rateCross": 0.8018
+    },
+    {
+      "currencyCodeA": 496,
+      "currencyCodeB": 980,
+      "date": 1796813344,
+      "rateCross": 0.0125
+    },
+    {
+      "currencyCodeA": 480,
+      "currencyCodeB": 980,
+      "date": 1796834613,
+      "rateCross": 0.9776
+    },
+    {
+      "currencyCodeA": 454,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.027
+    },
+    {
+      "currencyCodeA": 484,
+      "currencyCodeB": 980,
+      "date": 1796839411,
+      "rateCross": 2.2976
+    },
+    {
+      "currencyCodeA": 458,
+      "currencyCodeB": 980,
+      "date": 1796839311,
+      "rateCross": 10.9955
+    },
+    {
+      "currencyCodeA": 943,
+      "currencyCodeB": 980,
+      "date": 1796834767,
+      "rateCross": 0.7181
+    },
+    {
+      "currencyCodeA": 516,
+      "currencyCodeB": 980,
+      "date": 1796838376,
+      "rateCross": 2.6225
+    },
+    {
+      "currencyCodeA": 566,
+      "currencyCodeB": 980,
+      "date": 1796757820,
+      "rateCross": 0.0326
+    },
+    {
+      "currencyCodeA": 558,
+      "currencyCodeB": 980,
+      "date": 1796830611,
+      "rateCross": 1.2406
+    },
+    {
+      "currencyCodeA": 578,
+      "currencyCodeB": 980,
+      "date": 1796839454,
+      "rateCross": 4.6091
+    },
+    {
+      "currencyCodeA": 524,
+      "currencyCodeB": 980,
+      "date": 1796831243,
+      "rateCross": 0.3071
+    },
+    {
+      "currencyCodeA": 554,
+      "currencyCodeB": 980,
+      "date": 1796836332,
+      "rateCross": 24.6195
+    },
+    {
+      "currencyCodeA": 512,
+      "currencyCodeB": 980,
+      "date": 1796830111,
+      "rateCross": 118.1036
+    },
+    {
+      "currencyCodeA": 604,
+      "currencyCodeB": 980,
+      "date": 1796837378,
+      "rateCross": 13.0893
+    },
+    {
+      "currencyCodeA": 608,
+      "currencyCodeB": 980,
+      "date": 1796839490,
+      "rateCross": 0.7097
+    },
+    {
+      "currencyCodeA": 586,
+      "currencyCodeB": 980,
+      "date": 1796837395,
+      "rateCross": 0.1646
+    },
+    {
+      "currencyCodeA": 985,
+      "currencyCodeB": 980,
+      "date": 1796839492,
+      "rateCross": 11.1737
+    },
+    {
+      "currencyCodeA": 600,
+      "currencyCodeB": 980,
+      "date": 1796837328,
+      "rateCross": 0.0072
+    },
+    {
+      "currencyCodeA": 634,
+      "currencyCodeB": 980,
+      "date": 1796838764,
+      "rateCross": 12.4665
+    },
+    {
+      "currencyCodeA": 946,
+      "currencyCodeB": 980,
+      "date": 1796839491,
+      "rateCross": 9.2393
+    },
+    {
+      "currencyCodeA": 941,
+      "currencyCodeB": 980,
+      "date": 1796839387,
+      "rateCross": 0.4207
+    },
+    {
+      "currencyCodeA": 682,
+      "currencyCodeB": 980,
+      "date": 1796839485,
+      "rateCross": 12.1048
+    },
+    {
+      "currencyCodeA": 690,
+      "currencyCodeB": 980,
+      "date": 1796836089,
+      "rateCross": 3.1626
+    },
+    {
+      "currencyCodeA": 938,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.0045
+    },
+    {
+      "currencyCodeA": 752,
+      "currencyCodeB": 980,
+      "date": 1796839473,
+      "rateCross": 4.414
+    },
+    {
+      "currencyCodeA": 702,
+      "currencyCodeB": 980,
+      "date": 1796838825,
+      "rateCross": 35.1691
+    },
+    {
+      "currencyCodeA": 694,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.0019
+    },
+    {
+      "currencyCodeA": 706,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.081
+    },
+    {
+      "currencyCodeA": 968,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 1.2112
+    },
+    {
+      "currencyCodeA": 748,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 2.598
+    },
+    {
+      "currencyCodeA": 764,
+      "currencyCodeB": 980,
+      "date": 1796839481,
+      "rateCross": 1.345
+    },
+    {
+      "currencyCodeA": 972,
+      "currencyCodeB": 980,
+      "date": 1796833110,
+      "rateCross": 4.889
+    },
+    {
+      "currencyCodeA": 788,
+      "currencyCodeB": 980,
+      "date": 1796838631,
+      "rateCross": 14.9305
+    },
+    {
+      "currencyCodeA": 949,
+      "currencyCodeB": 980,
+      "date": 1796839469,
+      "rateCross": 0.8919
+    },
+    {
+      "currencyCodeA": 901,
+      "currencyCodeB": 980,
+      "date": 1796834307,
+      "rateCross": 1.3787
+    },
+    {
+      "currencyCodeA": 834,
+      "currencyCodeB": 980,
+      "date": 1796838865,
+      "rateCross": 0.017
+    },
+    {
+      "currencyCodeA": 800,
+      "currencyCodeB": 980,
+      "date": 1796837006,
+      "rateCross": 0.0105
+    },
+    {
+      "currencyCodeA": 858,
+      "currencyCodeB": 980,
+      "date": 1796839074,
+      "rateCross": 1.0991
+    },
+    {
+      "currencyCodeA": 860,
+      "currencyCodeB": 980,
+      "date": 1796838697,
+      "rateCross": 0.0037
+    },
+    {
+      "currencyCodeA": 704,
+      "currencyCodeB": 980,
+      "date": 1796839244,
+      "rateCross": 0.0017
+    },
+    {
+      "currencyCodeA": 950,
+      "currencyCodeB": 980,
+      "date": 1796777967,
+      "rateCross": 0.0753
+    },
+    {
+      "currencyCodeA": 952,
+      "currencyCodeB": 980,
+      "date": 1796837128,
+      "rateCross": 0.0756
+    },
+    {
+      "currencyCodeA": 886,
+      "currencyCodeB": 980,
+      "date": 1796767205,
+      "rateCross": 0.027
+    },
+    {
+      "currencyCodeA": 710,
+      "currencyCodeB": 980,
+      "date": 1796838580,
+      "rateCross": 2.6214
+    }
+  ]
+}
