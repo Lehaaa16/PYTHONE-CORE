@@ -12,13 +12,13 @@ with open("words.txt", "r", encoding="utf-8") as file:
 while True:
     # continue? Y/N
     while True:
-        ans = input(f"{BLUE}Continue? {GREEN}Y{BLUE}/{RED}N{RESET}: ").strip().lower()
+        ans = input(f"{BLUE}Continue? {GREEN}Y{RESET}/{RED}N{RESET}: ").strip().lower()
         if ans in ("y", "n"):
             break
         print(f"{RED}Введіть нормальну відповідь!{RESET}")
 
     if ans == "n":
-        print("Program termination...")
+        print(f"{RED}Program termination...")
         break
     # show randon word from list: words = []
     word = random.choice(words)
